@@ -240,11 +240,11 @@
         .footer-links a:hover { color: var(--text-secondary); }
         .footer-inner { gap: 2rem; }
         .footer-links { margin-left: auto; }
-        .soc2-badge { display: inline-flex; flex: none; line-height: 0; text-decoration: none; }
-        .soc2-badge img { display: block; width: 88px; height: auto; font-size: 11px; line-height: 1.3; color: var(--text-muted); overflow: hidden; }
+        .soc2-badge { position: relative; display: inline-block; flex: none; width: 88px; height: 133px; margin-top: 22px; line-height: 0; text-decoration: none; }
+        .soc2-badge::after { content: ""; position: absolute; inset: 0; background: url("https://badges.oneleet.com/badge/03bc1927-8bfd-4064-8c52-28d7ed29d76f?dark=true") center / 100% 100% no-repeat; }
+        .soc2-fallback { position: absolute; inset: 3% 6% 21%; display: flex; align-items: center; justify-content: center; text-align: center; border: 1px solid var(--border); border-radius: 6px; background: var(--bg-card); color: var(--text-primary); font-size: 12px; font-weight: 600; line-height: 1.3; }
         .soc2-badge:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-        .soc2-badge { margin-top: 22px; }
-        @media (max-width: 1070px) { .soc2-badge { margin-top: 0; } .soc2-badge img { width: 80px; } }
+        @media (max-width: 1070px) { .soc2-badge { margin-top: 0; width: 80px; height: 121px; } }
 
         /* ANIMATIONS */
         .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
@@ -545,7 +545,7 @@
         <div class="footer-inner">
             <div class="footer-left"><span class="nav-logo-mark" style="width:22px;height:22px;font-size:0.7rem;border-radius:5px;">V</span>&copy; 2026 VinFlow — a <a href="https://vinsphere.com" style="color:var(--accent);text-decoration:none;">VinSphere</a> brand. All rights reserved.</div>
             <div class="footer-links"><a href="https://vinsphere.com">VinSphere</a><a href="https://www.vinsnipe.com">VinSnipe</a><a href="https://www.vinpresence.com">VinPresence</a><a href="mailto:sales@vinsphere.com">Contact</a></div>
-            <a class="soc2-badge" href="https://trust.vinsphere.com" title="VinSphere Trust Center (opens in a new tab)" target="_blank" rel="noopener noreferrer"><img src="https://badges.oneleet.com/badge/03bc1927-8bfd-4064-8c52-28d7ed29d76f?dark=true" alt="SOC 2 Type 2 audit in progress, monitored by Oneleet" width="88" height="133" loading="lazy" decoding="async" /></a>
+            <a class="soc2-badge" href="https://trust.vinsphere.com" title="VinSphere Trust Center (opens in a new tab)" target="_blank" rel="noopener noreferrer" aria-label="SOC 2 Type 2 audit in progress, monitored by Oneleet. Trust Center, opens in a new tab"><span class="soc2-fallback" aria-hidden="true">SOC 2<br>Type 2<br>In progress</span></a>
         </div>
         <div style="max-width:1100px;margin:0.75rem auto 0;padding:0 2rem;text-align:center;"><span style="font-size:0.75rem;color:var(--text-muted);letter-spacing:0.02em;">VinFlow&#8482;, VinSnipe&#8482; and VinPresence&#8482; are trademarks of VinSphere LLC.</span></div>
     </footer>
